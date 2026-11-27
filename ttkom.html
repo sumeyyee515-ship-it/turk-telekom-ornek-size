@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="İnternet, modem, televizyon ve teknik destek hizmetleri hakkında bilgi alın.">
+    <title>Telekom Hizmet Merkezi</title>
+    <link rel="stylesheet" href="ttkom.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <a class="logo" href="#anasayfa">
+            <span>TELEKOM</span>
+            <small>HİZMET MERKEZİ</small>
+        </a>
+
+        <button id="menu-button" type="button"
+                aria-label="Menüyü aç veya kapat"
+                aria-expanded="false">☰</button>
+
+        <nav>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#hizmetler">Hizmetler</a>
+            <a href="#paketler">Paketler</a>
+            <a href="#destek">Destek</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="anasayfa" class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">Dijital dünyaya bağlanın</span>
+                <h1>İhtiyacınıza uygun telekom çözümleri</h1>
+                <p>
+                    İnternet, modem, televizyon ve teknik destek hizmetleri
+                    hakkında bilgi almak için doğru yerdesiniz.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#hizmetler" class="btn btn-primary">Hizmetleri İncele</a>
+                    <a href="#iletisim" class="btn btn-outline">Bize Ulaşın</a>
+                </div>
+            </div>
+            <div class="hero-visual" aria-hidden="true">
+                <div class="signal-icon">⌁</div>
+                <div class="signal-circle"></div>
+            </div>
+        </section>
+
+        <section id="hizmetler" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">Neler sunuyoruz?</span>
+                <h2>Hizmetlerimiz</h2>
+                <p>İhtiyacınıza uygun hizmeti keşfedin.</p>
+            </div>
+
+            <div class="services-grid">
+                <article class="service-card">
+                    <div class="card-icon">⌁</div>
+                    <h3>İnternet Hizmetleri</h3>
+                    <p>İnternet bağlantısı ve paket seçenekleri hakkında bilgi alın.</p>
+                    <a href="#internet-detay" class="text-link">Detayları Gör →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="card-icon">▣</div>
+                    <h3>Modem İşlemleri</h3>
+                    <p>Modem kurulumu ve bağlantı sorunlarıyla ilgili destek alın.</p>
+                    <a href="#modem-detay" class="text-link">Detayları Gör →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="card-icon">▤</div>
+                    <h3>Televizyon Hizmetleri</h3>
+                    <p>Televizyon bağlantısı ve cihazlar hakkında bilgi edinin.</p>
+                    <a href="#tv-detay" class="text-link">Detayları Gör →</a>
+                </article>
+
+                <article class="service-card">
+                    <div class="card-icon">◉</div>
+                    <h3>Teknik Destek</h3>
+                    <p>Karşılaştığınız teknik sorunlar için destek seçeneklerini inceleyin.</p>
+                    <a href="#destek" class="text-link">Destek Al →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="hizmet-detaylari" class="section section-muted">
+            <div class="section-heading">
+                <span class="eyebrow">Size nasıl yardımcı olabiliriz?</span>
+                <h2>Hizmet Detayları</h2>
+            </div>
+
+            <div class="details-grid">
+                <article id="internet-detay" class="detail-card">
+                    <h3>İnternet</h3>
+                    <p>Bağlantı seçenekleri, internet paketleri ve kullanım ihtiyaçlarınız hakkında bilgi alabilirsiniz.</p>
+                </article>
+
+                <article id="modem-detay" class="detail-card">
+                    <h3>Modem</h3>
+                    <p>Modem kurulumu, kablosuz bağlantı ve bağlantı sorunlarıyla ilgili temel bilgilere ulaşabilirsiniz.</p>
+                </article>
+
+                <article id="tv-detay" class="detail-card">
+                    <h3>Televizyon</h3>
+                    <p>Televizyon cihazları, bağlantı işlemleri ve hizmet seçenekleri hakkında bilgi edinebilirsiniz.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="paketler" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">Size uygun seçeneği bulun</span>
+                <h2>İnternet Paketleri</h2>
+                <p>Aşağıdaki örnek paketleri inceleyip bilgi talebi oluşturabilirsiniz.</p>
+            </div>
+
+            <div class="packages-grid">
+                <article class="package-card">
+                    <h3>Başlangıç</h3>
+                    <p class="package-description">Temel internet ihtiyaçları için.</p>
+                    <ul>
+                        <li>Günlük internet kullanımı</li>
+                        <li>Temel bağlantı ihtiyaçları</li>
+                        <li>Bilgi ve destek seçenekleri</li>
+                    </ul>
+                    <a href="#iletisim" class="btn btn-outline package-button"
+                       data-service="internet">Bilgi Al</a>
+                </article>
+
+                <article class="package-card featured">
+                    <span class="popular-label">ÖNE ÇIKAN</span>
+                    <h3>Avantaj</h3>
+                    <p class="package-description">Daha yoğun kullanım için.</p>
+                    <ul>
+                        <li>Evde internet kullanımı</li>
+                        <li>Birden fazla cihaz ihtiyacı</li>
+                        <li>Bilgi ve destek seçenekleri</li>
+                    </ul>
+                    <a href="#iletisim" class="btn btn-primary package-button"
+                       data-service="internet">Bilgi Al</a>
+                </article>
+
+                <article class="package-card">
+                    <h3>Premium</h3>
+                    <p class="package-description">Yoğun bağlantı ihtiyacı için.</p>
+                    <ul>
+                        <li>Yoğun internet kullanımı</li>
+                        <li>Çoklu cihaz ihtiyaçları</li>
+                        <li>Bilgi ve destek seçenekleri</li>
+                    </ul>
+                    <a href="#iletisim" class="btn btn-outline package-button"
+                       data-service="internet">Bilgi Al</a>
+                </article>
+            </div>
+
+            <p class="disclaimer">
+                Not: Paket adları örnek amaçlıdır; gerçek tarife veya fiyat teklifi değildir.
+            </p>
+        </section>
+
+        <section id="destek" class="section section-muted">
+            <div class="section-heading">
+                <span class="eyebrow">Yanınızdayız</span>
+                <h2>Destek Merkezi</h2>
+                <p>İhtiyacınıza göre destek seçeneklerinden yararlanın.</p>
+            </div>
+
+            <div class="support-grid">
+                <article class="support-card">
+                    <h3>Teknik Destek</h3>
+                    <p>Bağlantı ve cihazlarla ilgili yaşadığınız sorunları bize iletin.</p>
+                    <a href="#iletisim" class="text-link">İletişime Geç →</a>
+                </article>
+
+                <article class="support-card">
+                    <h3>Sıkça Sorulan Sorular</h3>
+                    <p>Sık karşılaşılan soruların cevaplarını inceleyin.</p>
+                    <a href="#sss" class="text-link">Soruları Gör →</a>
+                </article>
+
+                <article class="support-card">
+                    <h3>İletişim</h3>
+                    <p>Hizmetler hakkında bilgi almak için mesaj bırakın.</p>
+                    <a href="#iletisim" class="text-link">Mesaj Gönder →</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="sss" class="section">
+            <div class="section-heading">
+                <span class="eyebrow">Merak ettikleriniz</span>
+                <h2>Sıkça Sorulan Sorular</h2>
+                <p>Cevapları görmek için sorulara tıklayın.</p>
+            </div>
+
+            <div class="faq-list">
+                <article class="faq-item">
+                    <h3 tabindex="0">İnternet bağlantım çalışmıyorsa ne yapabilirim?</h3>
+                    <p>Öncelikle modem bağlantılarını ve cihazın ışıklarını kontrol edebilirsiniz. Sorun devam ederse teknik destek için iletişim formunu kullanabilirsiniz.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3 tabindex="0">Modem kurulumu hakkında nasıl bilgi alabilirim?</h3>
+                    <p>Modem modelinize ve bağlantı türünüze uygun kurulum bilgileri için destek talebi oluşturabilirsiniz.</p>
+                </article>
+
+                <article class="faq-item">
+                    <h3 tabindex="0">Hizmetler hakkında nasıl bilgi talep edebilirim?</h3>
+                    <p>İletişim formundaki hizmet alanını seçip mesajınızı gönderebilirsiniz. Bu proje form gönderimini örnek olarak gösterir; gerçek bir sisteme mesaj iletmez.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="hakkimizda" class="section about-section">
+            <div class="about-content">
+                <span class="eyebrow">Bizi tanıyın</span>
+                <h2>Hakkımızda</h2>
+               <p>
+    Telekom Hizmet Merkezi, internet, modem, televizyon ve teknik
+    destek hizmetlerini tanıtmak amacıyla hazırladığım kişisel
+    web projemdir.
+</p>
+
+<p>
+    Projeyi geliştirirken HTML ile sayfanın yapısını oluşturdum,
+    CSS ile tasarımını düzenledim ve JavaScript ile tema değiştirme,
+    mobil menü, sıkça sorulan sorular ve iletişim formu gibi
+    etkileşimli özellikler ekledim. Ayrıca sitenin farklı ekran
+    boyutlarında düzgün görüntülenmesine dikkat ettim.
+</p>
+            </div>
+        </section>
+
+        <section id="iletisim" class="section section-muted">
+            <div class="section-heading">
+                <span class="eyebrow">Bizimle iletişime geçin</span>
+                <h2>İletişim Formu</h2>
+                <p>Formu doldurarak örnek bir bilgi talebi oluşturabilirsiniz.</p>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <div class="form-group">
+                    <label for="ad">Ad Soyad</label>
+                    <input type="text" id="ad" name="ad"
+                           placeholder="Adınızı ve soyadınızı girin"
+                           autocomplete="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-posta</label>
+                    <input type="email" id="email" name="email"
+                           placeholder="ornek@mail.com"
+                           autocomplete="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="hizmet">İlgilendiğiniz Hizmet</label>
+                    <select id="hizmet" name="hizmet" required>
+                        <option value="">Bir hizmet seçin</option>
+                        <option value="internet">İnternet</option>
+                        <option value="modem">Modem</option>
+                        <option value="televizyon">Televizyon</option>
+                        <option value="teknik-destek">Teknik Destek</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mesaj">Mesajınız</label>
+                    <textarea id="mesaj" name="mesaj" rows="5"
+                              placeholder="Mesajınızı buraya yazın"
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary form-submit">
+                    Mesajı Gönder
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 Telekom Hizmet Merkezi — Kişisel portföy projesi.</p>
+        <a href="#anasayfa">Yukarı Çık ↑</a>
+    </footer>
+
+    <script src="ttkom.js"></script>
+</body>
+</html>
